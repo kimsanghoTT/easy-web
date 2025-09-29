@@ -1,0 +1,63 @@
+.gameDetailContainer {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #222;
+}
+
+.detailBox {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.gameImage {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.info {
+    flex: 1;
+    min-width: 250px;
+}
+
+.desc {
+    font-size: 1rem;
+    color: #444;
+    margin-bottom: 16px;
+    line-height: 1.5;
+}
+
+.rating, .price {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.recommend {
+    display: inline-block;
+    padding: 4px 8px;
+    background: #ff6b00;
+    color: #fff;
+    border-radius: 6px;
+    margin-right: 8px;
+    font-size: 0.9rem;
+}
+
+.discount {
+    display: inline-block;
+    padding: 4px 8px;
+    background: #00aaff;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}

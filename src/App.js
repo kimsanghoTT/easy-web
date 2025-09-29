@@ -1,24 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import { Route, Routes } from 'react-router-dom';
+import Header from './component/layout/header';
+import Footer from './component/layout/footer';
+import Home from './component/home/home';
+import Games from './component/games/games';
+import Tips from './component/tips/tips';
+import GameDetail from './component/gameDetail/gameDetail';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+    <Header/>
+    <Routes>
+      <Route path='/' element={<Home/>}/>
+      <Route path="/games" element={<Games/>}/>
+      <Route path='/games/:id' element={<GameDetail/>}/>
+      <Route path='/tips' element={<Tips/>}/>
+    </Routes>
+    <Footer/>
+    </>
   );
 }
 

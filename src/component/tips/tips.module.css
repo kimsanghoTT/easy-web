@@ -1,0 +1,118 @@
+.contents {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: 'Noto Sans KR', sans-serif;
+    color: #333;
+}
+
+.contents section h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* react-tabs 기본 스타일 덮어쓰기 */
+.react-tabs__tab-list {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.react-tabs__tab {
+    padding: 10px 20px;
+    cursor: pointer;
+    background: #f0f0f0;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.react-tabs__tab--selected {
+    background: #ff6b00;
+    color: #fff;
+    font-weight: 600;
+}
+
+.react-tabs__tab:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+/* TabPanel 스타일 */
+.react-tabs__tab-panel {
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* dl, dt, dd 스타일 */
+dl {
+    margin-top: 16px;
+}
+
+dl div {
+    margin-bottom: 12px;
+}
+
+dt {
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #ff6b00;
+}
+
+dd {
+    margin-left: 16px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* 본문 텍스트 스타일 */
+.text {
+    font-size: 1rem;
+    color: #444;
+    margin-bottom: 12px;
+}
+
+/* h3, h4 스타일 */
+h3 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+h4 {
+    font-size: 1.2rem;
+    margin-top: 16px;
+    margin-bottom: 8px;
+    color: #ff6b00;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+    .react-tabs__tab-list {
+        gap: 8px;
+    }
+
+    .react-tabs__tab {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+    }
+
+    h4 {
+        font-size: 1rem;
+    }
+
+    .text, dd {
+        font-size: 0.9rem;
+    }
+}

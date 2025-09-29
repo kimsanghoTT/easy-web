@@ -1,0 +1,62 @@
+.header{
+    width: 100%;
+}
+.header .headerUpper {
+  display: flex;
+  padding: 0 3%;
+  justify-content: space-between;
+  align-items: center;
+}
+.headerUpper .logoBox{
+  font-family: "GMarketSans";
+  font-size: 24px;
+  text-align: center;
+  padding: 10px 0;
+}
+.logoBox img{
+  max-width: 50px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+.logoBox a span:first-of-type{
+  color: rgb(255, 0, 76);
+}
+.logoBox a span:last-of-type{
+  color: rgb(1, 140, 253);
+}
+.loginBtn button{
+  padding: 4px 8px;
+  background: #ccc;
+  font-size: 14px;
+  border-radius: 5px;
+}
+.header .headerLower{
+    background-color: rgb(10, 30, 60);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    height: 60px;
+}
+.headerLower a{
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px;
+  transition: .2s linear;
+}
+.headerLower a.active{
+  color: rgb(255, 0, 76);
+}
+
+.footer{
+  display: flex;
+  height: 100px;
+  align-items: center;
+  background-color: #333;
+  color: #fff;
+}
+.footer p{
+  max-width: 1280px;
+  margin: 0 auto;
+}
