@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/easy-web/static/css/main.15551d23.css",
+    "main.js": "/easy-web/static/js/main.34668a47.js",
+    "static/js/453.139fe6d7.chunk.js": "/easy-web/static/js/453.139fe6d7.chunk.js",
+    "index.html": "/easy-web/index.html",
+    "main.15551d23.css.map": "/easy-web/static/css/main.15551d23.css.map",
+    "main.34668a47.js.map": "/easy-web/static/js/main.34668a47.js.map",
+    "453.139fe6d7.chunk.js.map": "/easy-web/static/js/453.139fe6d7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.15551d23.css",
+    "static/js/main.34668a47.js"
+  ]
+}
